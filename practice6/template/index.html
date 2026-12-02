@@ -12,7 +12,7 @@
     <p>{{post.create_time}}</p>
     <p>{{post.published_time}}</p>
     <p>{{post.counted_view}}</p>
-    <a href="{% url 'post' post.pk %}">{{ post.name }}link</a>
+    <a href="{% url 'post' post.pk %}">{{ post.name }}link for view count </a>
     {% endfor %}
   </body>
 </html>
