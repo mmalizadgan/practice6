@@ -1,17 +1,18 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>blog practic6
-
-    </title>
-</head>
-
-<body>
-    <H1>practice5</H1>
-</body>
-
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>blog page</title>
+  </head>
+  <body>
+    {% for post in posts %}
+    <h1>{{post.title}}</h1>
+    <p>{{post.caption}}</p>
+    <p>{{post.create_time}}</p>
+    <p>{{post.published_time}}</p>
+    <p>{{post.counted_view}}</p>
+    <a href="{% url 'post' post.pk %}">{{ post.name }}link</a>
+    {% endfor %}
+  </body>
 </html>

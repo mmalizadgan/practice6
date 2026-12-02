@@ -20,5 +20,6 @@ from blog import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', views.blog ,name= 'blog')
+    path('', views.blog ,name= 'blog'),
+    path('post/<int:pk>/', views.post , name= 'post' )
 ]
